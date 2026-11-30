@@ -524,3 +524,17 @@ body {
     font-weight: 600;
   }
 }
+
+.toast {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background-color: #111827;
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+  z-index: 60;
+}
